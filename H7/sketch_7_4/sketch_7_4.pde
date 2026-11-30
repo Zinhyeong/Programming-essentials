@@ -2,8 +2,7 @@ for(int i = 1; i < 11; i++) {
   int som = i * 5;
   println(i + " x 5 = " + som);}
 
-//*oude werkt wel compleet als je hem ook start maar heb hem anders gemaakt.
-//*gewoon andere variabelen mee zitten vriemelen.
+//oudewerk*
 //int tafel = 5;
 //int g = 1;
 
